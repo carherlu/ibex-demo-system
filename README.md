@@ -29,11 +29,9 @@ python3 -m venv .venv
 source .venv/bin/activate
 
 # Install python requirements
+python -m pip install --upgrade pip setuptools wheel
 pip3 install -r python-requirements.txt
 ```
-
-You may need to run the last command twice if you get the following error:
-`ERROR: Failed building wheel for fusesoc`
 
 
 ## Building Software
